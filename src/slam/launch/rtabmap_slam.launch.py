@@ -32,7 +32,7 @@ def launch_setup(context):
     if compiled == 'True':
         slam_package_path = get_package_share_directory('slam')
     else:
-        slam_package_path = '/home/ubuntu/ros2_ws/src/slam'
+        slam_package_path = '/home/vc04/ros2_ws/src/slam'
 
     base_launch = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
